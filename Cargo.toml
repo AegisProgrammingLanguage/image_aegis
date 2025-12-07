@@ -1,0 +1,15 @@
+[package]
+name = "image_aegis"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[[bin]]
+name = "package"
+path = "scripts/build_package.rs"
+
+[dependencies]
+aegis = { path = "../aegis" }
+image = "0.24"
