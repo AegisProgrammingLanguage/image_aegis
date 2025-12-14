@@ -1,0 +1,27 @@
+namespace Img {
+    func load(path) {
+        var raw = image_load(path)
+
+        if (raw == null) {
+            return null
+        }
+
+        return new Img.Image(raw)
+    }
+
+    class Image {
+        public width
+        public height
+        public pixel
+
+        init(raw_data) {
+            this.width = raw_data.get("width")
+            this.height = raw_data.get("height")
+            this.pixels = raw_data.get("data")
+        }
+
+        public info() {
+            print "Image: ${this.width} x ${this.height} px"
+        }
+    }
+}

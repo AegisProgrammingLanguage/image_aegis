@@ -1,0 +1,19 @@
+[project]
+name = "image"
+version = "0.1.4"
+description = "Aegis Natives Binding for the rust library image"
+author = "Ethan Rucar <ethan.rucar@gmail.com>"
+license = "MIT"
+exclude = [
+    "src",
+    "target",
+    "Cargo.lock",
+    "Cargo.toml",
+]
+
+[targets]
+linux = "libimage.so"
+window = "image.dll"
+macos = "libimage.dylib"
+
+[dependencies]
